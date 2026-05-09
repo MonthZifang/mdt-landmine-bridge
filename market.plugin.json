@@ -1,0 +1,22 @@
+{
+  "metadataVersion": 1,
+  "name": "mdt-landmine-bridge",
+  "displayName": "MDT Landmine Bridge",
+  "displayNameZh": "MDT 跳板地雷",
+  "author": "monthzifang",
+  "description": "Scans shock mines, syncs remote server status, renders labels above mines, and opens server or web targets.",
+  "descriptionZh": "扫描地图地雷，定时同步远程服务器状态，并把跳转信息渲染在地雷上方。",
+  "version": "v1",
+  "requiredMarketVersion": "v1",
+  "channel": "native",
+  "targets": [
+    "original"
+  ],
+  "downloadUrls": [
+    "https://raw.githubusercontent.com/MonthZifang/mdt-landmine-bridge/main/dist/mdt-landmine-bridge.jar",
+    "https://raw.githubusercontent.com/MonthZifang/mdt-landmine-bridge/main/plugin.json"
+  ],
+  "dependencies": [],
+  "repositoryUrl": "https://github.com/MonthZifang/mdt-landmine-bridge",
+  "entry": "com.mdt.landminebridge.LandmineBridgePlugin"
+}
