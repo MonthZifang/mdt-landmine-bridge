@@ -13,7 +13,7 @@
     "original"
   ],
   "downloadUrls": [
-    "https://raw.githubusercontent.com/MonthZifang/mdt-landmine-bridge/main/dist/mdt-landmine-bridge.jar",
+    "https://raw.githubusercontent.com/MonthZifang/mdt-landmine-bridge/7ca3223/dist/mdt-landmine-bridge.jar",
     "https://raw.githubusercontent.com/MonthZifang/mdt-landmine-bridge/main/plugin.json"
   ],
   "dependencies": [],
